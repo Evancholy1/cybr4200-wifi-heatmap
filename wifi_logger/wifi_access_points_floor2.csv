@@ -1,0 +1,11 @@
+ap_id,location,x_m,y_m,radio_id_last3bytes,5ghz_channel,model,notes
+AP1,Open office 215 (north),8.7,6.9,,,,
+AP2,Office 215L,1.5,11.0,,,,
+AP3,Office 215F,6.6,14.3,,,,
+AP4,Open office 215 (south),11.7,19.2,,,,
+AP5,Office 215B,4.3,24.2,,,,
+AP6,Corridor CR215,12.0,29.3,,,,
+AP7,Room 200A (west),15.7,31.4,,,,
+AP8,Room 200A (east),20.6,31.4,,,,
+AP9,Room 200,25.0,31.7,,,,
+AP10,Conference 212,4.5,35.9,,,,

@@ -1,0 +1,73 @@
+2026-12-04T11:16:09  matched AP10 -> e2:5c:91 (-48.0 dBm)
+2026-12-04T11:17:56  P25 attempt 1: 7 radios, 30 link samples, 72 s
+2026-12-04T11:20:09  R0 attempt 1: 25 radios, 30 link samples, 93 s
+2026-12-04T11:20:53  matched AP6 -> e2:5c:b1 (-51.0 dBm)
+2026-12-04T11:22:48  P42 attempt 1: 24 radios, 30 link samples, 73 s
+2026-12-04T11:23:38  matched AP7 -> e2:5d:38 (-53.0 dBm)
+2026-12-04T11:24:58  matched AP8 -> e2:5c:8e (-56.0 dBm)
+2026-12-04T11:27:07  P34 attempt 1: 23 radios, 30 link samples, 82 s
+2026-12-04T11:27:48  matched AP9 -> e2:5c:8e (-53.0 dBm)
+2026-12-04T11:29:34  P32 attempt 1: 16 radios, 30 link samples, 74 s
+2026-12-04T11:31:14  P31 attempt 1: 11 radios, 30 link samples, 74 s
+2026-12-04T11:33:14  P30 attempt 1: 17 radios, 30 link samples, 75 s
+2026-12-04T11:34:52  P29 attempt 1: 14 radios, 30 link samples, 73 s
+2026-12-04T11:36:25  P28 attempt 1: 14 radios, 30 link samples, 73 s
+2026-12-04T11:38:50  P43 attempt 1: 22 radios, 30 link samples, 73 s
+2026-12-04T11:40:52  P45 attempt 1: 20 radios, 30 link samples, 76 s
+2026-12-04T11:42:32  P47 attempt 1: 20 radios, 30 link samples, 81 s
+2026-12-04T11:45:13  P49 attempt 1: 20 radios, 30 link samples, 74 s
+2026-12-04T11:48:02  P23 attempt 1: 17 radios, 30 link samples, 74 s
+2026-12-04T11:50:40  P24 attempt 1: 17 radios, 30 link samples, 80 s
+2026-12-04T11:53:14  P48 attempt 1: 16 radios, 30 link samples, 74 s
+2026-12-04T11:55:34  P41 attempt 1: 25 radios, 30 link samples, 74 s
+2026-12-04T11:57:47  P38 attempt 1: 24 radios, 30 link samples, 73 s
+2026-12-04T11:59:25  P39 attempt 1: 23 radios, 30 link samples, 74 s
+2026-12-04T12:01:06  P40 attempt 1: 21 radios, 30 link samples, 74 s
+2026-12-04T12:02:26  matched AP4 -> e2:5c:9d (-52.0 dBm)
+2026-12-04T12:04:14  P33 attempt 1: 23 radios, 30 link samples, 75 s
+2026-12-04T12:05:54  P37 attempt 1: 23 radios, 29 link samples, 74 s
+2026-12-04T12:08:00  P36 attempt 1: 24 radios, 30 link samples, 84 s
+2026-12-04T12:09:49  P35 attempt 1: 27 radios, 30 link samples, 76 s
+2026-12-04T12:18:33  matched AP1 -> e2:5c:f5 (-50.0 dBm)
+2026-12-04T12:20:16  P07 attempt 1: 16 radios, 30 link samples, 72 s
+2026-12-04T12:22:35  P44 attempt 1: 21 radios, 30 link samples, 75 s
+2026-12-04T12:24:55  matched AP5 -> e2:5c:ae (-60.0 dBm)
+2026-12-04T12:26:48  P51 attempt 1: 18 radios, 30 link samples, 73 s
+2026-12-04T12:28:56  P52 attempt 1: 17 radios, 30 link samples, 73 s
+2026-12-04T12:30:37  P21 attempt 1: 17 radios, 30 link samples, 83 s
+2026-12-04T12:32:27  P20 attempt 1: 14 radios, 30 link samples, 79 s
+2026-12-04T12:34:22  P17 attempt 1: 16 radios, 30 link samples, 78 s
+2026-12-04T12:35:08  matched AP3 -> e2:5c:9d (-55.0 dBm)
+2026-12-04T12:37:39  P54 attempt 1: 21 radios, 30 link samples, 72 s
+2026-12-04T12:39:41  P61 attempt 1: 23 radios, 30 link samples, 74 s
+2026-12-04T12:41:34  P55 attempt 1: 20 radios, 30 link samples, 73 s
+2026-12-04T12:43:17  P60 attempt 1: 19 radios, 30 link samples, 79 s
+2026-12-04T12:44:48  P59 attempt 1: 19 radios, 30 link samples, 74 s
+2026-12-04T12:46:30  P57 attempt 1: 17 radios, 30 link samples, 79 s
+2026-12-04T12:48:07  P58 attempt 1: 21 radios, 30 link samples, 80 s
+2026-12-04T12:50:20  P06 attempt 1: 15 radios, 30 link samples, 75 s
+2026-12-04T12:52:06  P04 attempt 1: 14 radios, 30 link samples, 74 s
+2026-12-04T12:54:11  P01 attempt 1: 10 radios, 30 link samples, 86 s
+2026-12-04T12:55:36  P10 attempt 1: 10 radios, 30 link samples, 72 s
+2026-12-04T12:58:01  matched AP2 -> e2:5d:27 (-50.0 dBm)
+2026-12-04T13:00:09  P08 attempt 1: 14 radios, 30 link samples, 75 s
+2026-12-04T13:03:04  P26 attempt 1: 14 radios, 30 link samples, 71 s
+2026-12-04T13:05:34  P46 attempt 1: 20 radios, 30 link samples, 73 s
+2026-12-04T13:09:59  R0 attempt 2: 26 radios, 30 link samples, 71 s
+2026-12-04T13:10:46  SKIPPED P02: no access
+2026-12-04T13:10:54  SKIPPED P03: no access
+2026-12-04T13:10:57  SKIPPED P05: no access
+2026-12-04T13:11:00  SKIPPED P09: no access
+2026-12-04T13:11:02  SKIPPED P11: no access
+2026-12-04T13:11:04  SKIPPED P12: no access
+2026-12-04T13:11:05  SKIPPED P13: no access
+2026-12-04T13:11:07  SKIPPED P14: no access
+2026-12-04T13:11:10  SKIPPED P15: no access
+2026-12-04T13:11:12  SKIPPED P16: no access
+2026-12-04T13:11:13  SKIPPED P18: no access
+2026-12-04T13:11:15  SKIPPED P19: no access
+2026-12-04T13:11:17  SKIPPED P22: no access
+2026-12-04T13:11:19  SKIPPED P27: no access
+2026-12-04T13:11:21  SKIPPED P50: no access
+2026-12-04T13:11:23  SKIPPED P53: no access
+2026-12-04T13:11:24  SKIPPED P56: no access

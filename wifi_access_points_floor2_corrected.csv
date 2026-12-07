@@ -1,0 +1,11 @@
+ap_id,location,x_m,y_m,radio_id_last3bytes,5ghz_channel,model,notes
+AP1,Open office 215 (north),8.7,6.9,e2:5c:f5,149,,matched on site
+AP2,Office 215L,1.5,11.0,e2:5d:27,56,,matched on site
+AP3,Office 215F,6.6,14.3,e2:5d:48,161,,inferred from data: no on-site match; best path-loss fit (RMSE 4.7 dB vs 6.4)
+AP4,Open office 215 (south),11.7,19.2,e2:5c:9d,36,,matched on site; confirmed by fit
+AP5,Office 215B,4.3,24.2,e2:5c:ae,44,,matched on site; confirmed by fit
+AP6,Corridor CR215,12.0,29.3,e2:5c:b1,56,,matched on site
+AP7,Room 200A (west),15.7,31.4,e2:5d:38,40,,matched on site
+AP8,Room 200A (east),20.6,31.4,e2:5c:a1,48,,PROVISIONAL: AP8/AP9 not separable from data; recheck on site
+AP9,Room 200,25.0,31.7,e2:5c:8e,165,,PROVISIONAL: matched under AP9 at -53 dBm (vs -56 under AP8)
+AP10,Conference 212,4.5,35.9,e2:5c:91,157,,matched on site
