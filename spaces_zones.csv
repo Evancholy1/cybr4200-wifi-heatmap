@@ -1,0 +1,17 @@
+space,zone,aps_in_space,measured_points_in_space
+Break area,"South common area (210, break area, corridor CR215, lounge 200B)",,P24 P48
+Corridor CR215,"South common area (210, break area, corridor CR215, lounge 200B)",AP6,P33 P35 P41 P45 R0
+Lounge 200B,"South common area (210, break area, corridor CR215, lounge 200B)",,P36 P37
+Office 215B,Office 215B,AP5,
+Office 215F,Office 215F,AP3,
+Office 215L,Office 215L,AP2,
+Office services 210,"South common area (210, break area, corridor CR215, lounge 200B)",,P23 P47 P49
+Open office 215,Open office 215,AP1 AP4,P01 P04 P06 P07 P08 P10 P17 P20 P21 P38 P39 P40 P52 P54 P55 P57 P58 P59 P60 P61
+Room 200,Room 200A + 200 (no partition),AP9,P31 P32
+Room 200A,Room 200A + 200 (no partition),AP7 AP8,P28 P29 P30 P34 P42
+Room 206,Room 206,,P43
+Room 208,Room 208,,P44
+Room 209,Room 209,,P46
+Room 212,Room 212,AP10,P25
+Room 214,Room 214,,P26
+Room 215A,Room 215A,,P51

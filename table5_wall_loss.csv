@@ -1,0 +1,15 @@
+model,n,n 95% CI (+/-),wall loss L (dB),L 95% CI (+/-),sigma (dB),RMSE (dB),CV RMSE (dB)
+"Shared n, no wall term",3.18,0.21,,,5.28,5.20,5.36
+"Shared n, with wall term",2.80,0.22,6.2,1.6,4.89,4.81,4.97
+
+AP,zone,LOS readings,through-wall readings,"per-AP wall loss (dB, shared n; needs >= 4 each side)"
+AP1,Open office 215,20,15,5.4
+AP2,Office 215L,0,30,
+AP3,Office 215F,0,39,
+AP4,Open office 215,20,24,5.6
+AP5,Office 215B,0,40,
+AP6,"South common area (210, break area, corridor CR215, lounge 200B)",13,31,2.7
+AP7,Room 200A + 200 (no partition),7,32,9.5
+AP8,Room 200A + 200 (no partition),7,32,8.4
+AP9,Room 200A + 200 (no partition),7,29,8.9
+AP10,Room 212,1,24,
